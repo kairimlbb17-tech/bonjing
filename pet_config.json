@@ -1,0 +1,10 @@
+{
+  "feedCost": 5,
+  "waterCost": 5,
+  "feedCooldown": 3600000,
+  "waterCooldown": 3600000,
+  "sleepDuration": 600000,
+  "sleepCooldown": 3600000,
+  "rewardCoins": 10,
+  "boostDuration": 300000
+}
